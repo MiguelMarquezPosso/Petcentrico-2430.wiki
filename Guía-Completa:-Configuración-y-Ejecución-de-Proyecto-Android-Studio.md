@@ -1,6 +1,5 @@
-## Guía Completa: Configuración y Ejecución de Proyecto Android Studio
-## Requisitos Previos
-### 1. Herramientas Necesarias
+# Requisitos Previos
+## 1. Herramientas Necesarias
 
 Android Studio (última versión estable)
 JDK (Java Development Kit) versión 11 o superior
@@ -10,7 +9,7 @@ Windows 10/11
 macOS (versión reciente)
 Linux (distribución actualizada)
 
-2. Instalaciones Previas
+## 2. Instalaciones Previas
 
 Descargar e instalar Android Studio desde el sitio oficial de Google
 Configurar variables de entorno para Java y Android SDK
