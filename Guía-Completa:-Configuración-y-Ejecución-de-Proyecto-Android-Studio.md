@@ -10,12 +10,16 @@
 
 ## 2. Instalaciones Previas
 
-Descargar e instalar Android Studio desde el sitio oficial de Google
-Configurar variables de entorno para Java y Android SDK
-Tener Git instalado para clonar repositorios
+- Descargar e instalar Android Studio desde el sitio oficial de Google
+- Configurar variables de entorno para Java y Android SDK
+- Tener Git instalado para clonar repositorios
 
-Proceso de Configuración
-Paso 1: Clonar Repositorio
+### Proceso de Configuración
+
+### ### Paso 1: Clonar Repositorio
+
+git clone [URL_DEL_REPOSITORIO_GITHUB]
+
 Paso 2: Abrir Proyecto en Android Studio
 
 Iniciar Android Studio
