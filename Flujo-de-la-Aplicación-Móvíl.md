@@ -30,11 +30,11 @@
 
 ![image](https://github.com/user-attachments/assets/d38fcd17-07ea-4afe-ba16-3fd52751bdca)
 
-# 9. Registro de Usuario
+# 9. Confirmación de Pago de Usuario
 
 ![image](https://github.com/user-attachments/assets/2f35821d-ee1f-483a-ade3-1a4ddaeef7c5)
 
-# 10. Confirmación de Pago de Usuario
+# 10. Registro de Usuario
 
 ![image](https://github.com/user-attachments/assets/df31786f-726a-4934-b328-ecae0b9ead67)
 
