@@ -18,33 +18,33 @@
 
 ### Paso 1: Clonar Repositorio
 
-git clone [URL_DEL_REPOSITORIO_GITHUB]
+- git clone [URL_DEL_REPOSITORIO_GITHUB]
 
-Paso 2: Abrir Proyecto en Android Studio
+### Paso 2: Abrir Proyecto en Android Studio
 
-Iniciar Android Studio
-Seleccionar "Open an Existing Project"
-Navegar hasta la carpeta del proyecto clonado
-Seleccionar el archivo build.gradle a nivel de proyecto
+- Iniciar Android Studio
+- Seleccionar "Open an Existing Project"
+- Navegar hasta la carpeta del proyecto clonado
+- Seleccionar el archivo build.gradle a nivel de proyecto
 
-Paso 3: Configuración de Gradle
+### Paso 3: Configuración de Gradle
 
-Android Studio iniciará la sincronización de Gradle automáticamente
-Verificar en la parte inferior que no existan errores de sincronización
-Si surgen problemas, ejecutar "Sync Project with Gradle Files"
+- Android Studio iniciará la sincronización de Gradle automáticamente
+- Verificar en la parte inferior que no existan errores de sincronización
+- Si surgen problemas, ejecutar "Sync Project with Gradle Files"
 
-Paso 4: Configurar Dispositivo de Ejecución
-Opción A: Emulador
+### Paso 4: Configurar Dispositivo de Ejecución
 
-Abrir "AVD Manager" (Android Virtual Devices)
-Crear nuevo dispositivo virtual
-Seleccionar imagen del sistema compatible
-Configurar características del dispositivo
-Iniciar emulador
+- Opción A: Emulador
+ - Abrir "AVD Manager" (Android Virtual Devices)
+ - Crear nuevo dispositivo virtual
+ - Seleccionar imagen del sistema compatible
+ - Configurar características del dispositivo
+ - Iniciar emulador
 
-Opción B: Dispositivo Físico
+- Opción B: Dispositivo Físico
 
-Activar "Modo Desarrollador" en dispositivo Android
+* Activar "Modo Desarrollador" en dispositivo Android
 Habilitar "Depuración USB"
 Conectar mediante cable USB
 Autorizar conexión desde Android Studio
