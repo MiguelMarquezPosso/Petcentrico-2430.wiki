@@ -14,9 +14,9 @@
 - Configurar variables de entorno para Java y Android SDK
 - Tener Git instalado para clonar repositorios
 
-### Proceso de Configuración
+## 3. Proceso de Configuración
 
-### ### Paso 1: Clonar Repositorio
+### Paso 1: Clonar Repositorio
 
 git clone [URL_DEL_REPOSITORIO_GITHUB]
 
