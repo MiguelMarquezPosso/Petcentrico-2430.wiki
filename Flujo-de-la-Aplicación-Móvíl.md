@@ -1,4 +1,4 @@
-# 1. Registro de Usuario
+# 1. Inicio de Sesión o Registro de Usuario
 
 ![image](https://github.com/user-attachments/assets/8ea1f9d8-7391-40dd-9bba-64198e778551)
 
@@ -38,10 +38,10 @@
 
 ![image](https://github.com/user-attachments/assets/df31786f-726a-4934-b328-ecae0b9ead67)
 
-# 11. Perfil del Usuario
+# 11. Mascotas del Usuario
 
 ![image](https://github.com/user-attachments/assets/a5208726-f256-48ef-b924-5bb79751760f)
 
-# 12. Mascotas de Usuario
+# 12. Añadir Mascotas
 
 ![image](https://github.com/user-attachments/assets/e4a84555-ee61-4a93-bcc2-8fc13bc31e4f)
