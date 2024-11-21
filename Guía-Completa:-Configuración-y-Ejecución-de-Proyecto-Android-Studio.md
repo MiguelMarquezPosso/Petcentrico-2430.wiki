@@ -1,13 +1,12 @@
 # Requisitos Previos
 ## 1. Herramientas Necesarias
 
-Android Studio (última versión estable)
-JDK (Java Development Kit) versión 11 o superior
-Sistema Operativo:
-
-Windows 10/11
-macOS (versión reciente)
-Linux (distribución actualizada)
+- Android Studio (última versión estable)
+- JDK (Java Development Kit) versión 11 o superior
+- Sistema Operativo:
+  - Windows 10/11
+  - macOS (versión reciente)
+  - Linux (distribución actualizada)
 
 ## 2. Instalaciones Previas
 
