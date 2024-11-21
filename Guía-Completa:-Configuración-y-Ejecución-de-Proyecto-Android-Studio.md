@@ -36,18 +36,18 @@
 ### Paso 4: Configurar Dispositivo de Ejecución
 
 - Opción A: Emulador
- - Abrir "AVD Manager" (Android Virtual Devices)
- - Crear nuevo dispositivo virtual
- - Seleccionar imagen del sistema compatible
- - Configurar características del dispositivo
- - Iniciar emulador
+  - Abrir "AVD Manager" (Android Virtual Devices)
+  - Crear nuevo dispositivo virtual
+  - Seleccionar imagen del sistema compatible
+  - Configurar características del dispositivo
+  - Iniciar emulador
 
 - Opción B: Dispositivo Físico
 
- - Activar "Modo Desarrollador" en dispositivo Android
- - Habilitar "Depuración USB"
- - Conectar mediante cable USB
- - Autorizar conexión desde Android Studio
+  - Activar "Modo Desarrollador" en dispositivo Android
+  - Habilitar "Depuración USB"
+  - Conectar mediante cable USB
+  - Autorizar conexión desde Android Studio
 
 ### Paso 5: Configuraciones Adicionales
 
